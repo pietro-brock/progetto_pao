@@ -1,6 +1,8 @@
 # progetto_pao
 In questo progetto ho sviluppato un activity manager con un calendario
-Per compilare il progetto serve avere docker installato e poi fare:
+Per compilare il progetto serve avere docker installato e buildare il container con 
+docker build -t unipd-oop/qt-env:2025 .
+poi va runnato il docker con questo comando 
 docker run -it --rm \
   -v "$(pwd):/home/student/activity_manager" \
   -w /home/student/activity_manager \
@@ -12,7 +14,7 @@ docker run -it --rm \
   unipd-oop/qt-env:2025
 
 
-  Una volta dentro il container fare
+  Infine una volta dentro il container fare
   qmake6
   make
   ./build/AgendaApp
